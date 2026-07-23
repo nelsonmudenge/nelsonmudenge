@@ -5,9 +5,9 @@
 </p>
 
 <div align="left" style="display: flex; justify-content: flex-start; align-items: center; gap: 15px; flex-wrap: wrap; margin-bottom: 20px;">
-  <a href="https://www.linkedin.com/in/nelsonmudenge/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/MrMudenge" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://www.instagram.com/mudenge_handwriting/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/nelsonmudenge/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/MrMudenge"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://www.instagram.com/mudenge_handwriting/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:nelsonmudenge@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
@@ -66,15 +66,15 @@ Here are some of the notable projects and businesses I've built and scaled:
 
 | Project / Startup | Role / Involvement | Description |
 | :--- | :--- | :--- |
-| **<a href="https://kiim.io" target="_blank" rel="noopener noreferrer">KIIM</a>** | CEO & Co-Founder | Driving technological and strategic growth. |
-| **<a href="http://huza.kiim.rw/" target="_blank" rel="noopener noreferrer">HUZA</a>** | Tech Lead & Full Stack Engineer | Scalable microservices-based monorepo application. |
-| **<a href="https://quikfret.rw" target="_blank" rel="noopener noreferrer">Quikfret</a>** | Lead Engineer | Seamless shipping and logistics platform. |
-| **<a href="https://farmpay.rw" target="_blank" rel="noopener noreferrer">Farmpay</a>** | Full Stack Developer | Fintech solution tailored for agricultural ecosystems. |
-| **<a href="https://palm360.rw" target="_blank" rel="noopener noreferrer">Palm360</a>** | Developer | Advanced real estate and property management ecosystem. |
-| **<a href="https://kazi.co.rw" target="_blank" rel="noopener noreferrer">Kazi</a>** | Software Engineer | Job matching and local workforce mobilization application. |
-| **<a href="https://truck.quikfret.rw/" target="_blank" rel="noopener noreferrer">Value Truck</a>** | Software Engineer | Freight routing, booking, and logistics management system. |
-| **<a href="http://academiastartup.co.rw/" target="_blank" rel="noopener noreferrer">Academia Startup</a>** | Technical Advisor | Nurturing and building tech solutions for academic innovations. |
-| **<a href="https://www.campuslink.co.rw/" target="_blank" rel="noopener noreferrer">CampusLink</a>** | Co-Founder / Developer | Social & educational networking platform for college students. |
+| **[KIIM](https://kiim.io)** | CEO & Co-Founder | Driving technological and strategic growth. |
+| **[HUZA](http://huza.kiim.rw/)** | Tech Lead & Full Stack Engineer | Scalable microservices-based monorepo application. |
+| **[Quikfret](https://quikfret.rw)** | CTO & Software Engineer | Seamless shipping and logistics platform. |
+| **[Farmpay](https://farmpay.rw)** | Full Stack Developer | Fintech solution tailored for agricultural ecosystems. |
+| **[Palm360](https://palm360.rw)** | Developer | Advanced real estate and property management ecosystem. |
+| **[Kazi](https://kazi.co.rw)** | Software Engineer | Job matching and local workforce mobilization application. |
+| **[Value Truck](https://truck.quikfret.rw/)** | Software Engineer | Freight routing, booking, and logistics management system. |
+| **[Academia Startup](http://academiastartup.co.rw/)** | Technical Advisor | Nurturing and building tech solutions for academic innovations. |
+| **[CampusLink](https://www.campuslink.co.rw/)** | Developer | Social & educational networking platform for college students. |
 
 ---
 
