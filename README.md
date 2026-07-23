@@ -5,9 +5,9 @@
 </p>
 
 <div align="left" style="display: flex; justify-content: flex-start; align-items: center; gap: 15px; flex-wrap: wrap; margin-bottom: 20px;">
-  <a href="https://www.linkedin.com/in/nelsonmudenge/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/MrMudenge" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://www.instagram.com/mudenge_handwriting/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/nelsonmudenge/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/MrMudenge"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://www.instagram.com/mudenge_handwriting/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:nelsonmudenge@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
@@ -82,10 +82,10 @@ Here are some of the notable projects and businesses I've built and scaled:
 
 <p align="center">
   <a href="https://github.com/nelsonmudenge" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api?username=nelsonmudenge&show_icons=true&theme=tokyonight&count_private=true" alt="Nelson's GitHub Stats" width="48%" />
+    <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=nelsonmudenge&show_icons=true&theme=tokyonight&count_private=true" alt="Nelson's GitHub Stats" width="48%" />
   </a>
   <a href="https://github.com/nelsonmudenge" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nelsonmudenge&layout=compact&theme=tokyonight" alt="Nelson's Top Languages" width="48%" />
+    <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs?username=nelsonmudenge&layout=compact&theme=tokyonight" alt="Nelson's Top Languages" width="48%" />
   </a>
 </p>
 
