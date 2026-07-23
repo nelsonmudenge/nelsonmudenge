@@ -82,7 +82,7 @@ Here are some of the notable projects and businesses I've built and scaled:
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nelsonmudenge&show_icons=true&theme=tokyonight&count_private=true" alt="Nelson's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nelsonmudenge&layout=compact&theme=tokyonight" alt="Nelson's Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nelsonmudenge&layout=compact&theme=tokyonight" alt="Nelson's Top Languages" width="48%" />
 </p>
 
 <p align="center">
