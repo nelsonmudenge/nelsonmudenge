@@ -5,15 +5,15 @@
 </p>
 
 <div align="left" style="display: flex; justify-content: flex-start; align-items: center; gap: 15px; flex-wrap: wrap; margin-bottom: 20px;">
-  <a href="https://www.linkedin.com/in/nelsonmudenge/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/MrMudenge"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://www.instagram.com/mudenge_handwriting/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/nelsonmudenge/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/MrMudenge" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://www.instagram.com/mudenge_handwriting/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:nelsonmudenge@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 ---
 
-### About Me
+### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/person-24.svg" width="20" height="20" /> About Me
 
 I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM**. I specialize in designing and engineering high-performance, distributed software systems. My expertise spans building scalable microservice architectures, real-time web platforms, and managing robust database infrastructures.
 
@@ -25,7 +25,7 @@ I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM**. 
 
 ---
 
-### Technical Stack
+### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/code-24.svg" width="20" height="20" /> Technical Stack
 
 <table align="center" border="0" cellpadding="10">
   <tr>
@@ -60,7 +60,7 @@ I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM**. 
 
 ---
 
-### Projects & Ventures
+### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/repo-24.svg" width="20" height="20" /> Projects & Ventures
 
 Here are some of the notable projects and businesses I've built and scaled:
 
@@ -78,15 +78,21 @@ Here are some of the notable projects and businesses I've built and scaled:
 
 ---
 
-### GitHub Analytics
+### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/graph-24.svg" width="20" height="20" /> GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nelsonmudenge&show_icons=true&theme=tokyonight&count_private=true" alt="Nelson's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nelsonmudenge&layout=compact&theme=tokyonight" alt="Nelson's Top Languages" width="48%" />
+  <a href="https://github.com/nelsonmudenge" target="_blank" rel="noopener noreferrer">
+    <img src="https://github-readme-stats.vercel.app/api?username=nelsonmudenge&show_icons=true&theme=tokyonight&count_private=true" alt="Nelson's GitHub Stats" width="48%" />
+  </a>
+  <a href="https://github.com/nelsonmudenge" target="_blank" rel="noopener noreferrer">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nelsonmudenge&layout=compact&theme=tokyonight" alt="Nelson's Top Languages" width="48%" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nelsonmudenge&theme=tokyonight" alt="Nelson's GitHub Streak" width="97%" />
+  <a href="https://github.com/nelsonmudenge" target="_blank" rel="noopener noreferrer">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=nelsonmudenge&theme=tokyonight" alt="Nelson's GitHub Streak" width="97%" />
+  </a>
 </p>
 
 ---
