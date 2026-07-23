@@ -1,10 +1,10 @@
 # Hi there, I'm Nelson Mudenge!
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=CEO+%26+Co-Founder+at+KIIM;Full+Stack+Software+Engineer;Building+Scalable+Microservices;Crafting+Modern+Web+Applications" alt="Typing SVG" />
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&center=false&vCenter=true&width=600&lines=CEO+%26+Co-Founder+at+KIIM;Full+Stack+Software+Engineer;Building+Scalable+Microservices;Crafting+Modern+Web+Applications" alt="Typing SVG" />
 </p>
 
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
+<div align="left" style="display: flex; justify-content: flex-start; align-items: center; gap: 15px; flex-wrap: wrap; margin-bottom: 20px;">
   <a href="https://www.linkedin.com/in/nelsonmudenge/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/MrMudenge"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
   <a href="https://www.instagram.com/mudenge_handwriting/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -13,7 +13,7 @@
 
 ---
 
-### <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/user.svg" width="20" height="20" /> About Me
+### About Me
 
 I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM**. I specialize in designing and engineering high-performance, distributed software systems. My expertise spans building scalable microservice architectures, real-time web platforms, and managing robust database infrastructures.
 
@@ -25,7 +25,7 @@ I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM**. 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/stackshare.svg" width="20" height="20" /> Technical Stack
+### Technical Stack
 
 <table align="center" border="0" cellpadding="10">
   <tr>
@@ -60,7 +60,7 @@ I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM**. 
 
 ---
 
-### <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/gitbook.svg" width="20" height="20" /> Projects & Ventures
+### Projects & Ventures
 
 Here are some of the notable projects and businesses I've built and scaled:
 
@@ -78,7 +78,7 @@ Here are some of the notable projects and businesses I've built and scaled:
 
 ---
 
-### <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/github.svg" width="20" height="20" /> GitHub Analytics
+### GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nelsonmudenge&show_icons=true&theme=tokyonight&count_private=true" alt="Nelson's GitHub Stats" width="48%" />
