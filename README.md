@@ -15,7 +15,7 @@
 
 ### <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/person-24.svg" width="20" height="20" /> About Me
 
-I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM**. I specialize in designing and engineering high-performance, distributed software systems. My expertise spans building scalable microservice architectures, real-time web platforms, and managing robust database infrastructures.
+I am a passionate **Full Stack Engineer** and the **CEO & Co-Founder of KIIM GROUP**. I specialize in designing and engineering high-performance, distributed software systems. My expertise spans building scalable microservice architectures, real-time web platforms, and managing robust database infrastructures.
 
 - **Current Role:** CEO & Co-Founder at **KIIM**
 - **My Philosophy:** We turn ideas into action. Share your vision or problem with me, and I will architect the possible solution for it.
