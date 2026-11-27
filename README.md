@@ -1,7 +1,7 @@
 # Hi there, I'm Nelson Mudenge!
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&center=false&vCenter=true&width=600&lines=CEO+%26+Co-Founder+at+KIIM;Full+Stack+Software+Engineer;Building+Scalable+Microservices;Crafting+Modern+Web+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=39D353&center=false&vCenter=true&width=600&lines=CEO+%26+Co-Founder+at+KIIM+GROUP;Full+Stack+Software+Engineer;Building+Scalable+Microservices;Crafting+Modern+Web+Applications" alt="Typing SVG" />
 </p>
 
 <div align="left" style="display: flex; justify-content: flex-start; align-items: center; gap: 15px; flex-wrap: wrap; margin-bottom: 20px;">
